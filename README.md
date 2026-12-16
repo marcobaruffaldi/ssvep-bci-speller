@@ -22,9 +22,13 @@ All six project helper functions are contained in `elena_def.m`; no additional p
 ```text
 elena_def.m       Main MATLAB analysis, including its local helper functions
 data/README.md   Required external-input structure
+docs/            Original final report and presentation
 ```
 
-The final report and presentation are retained in the local project collection; their upload is pending confirmation because they contain participant-specific results.
+- [Final report (PDF)](docs/Trabajo%20final.pdf)
+- [Final presentation (PowerPoint)](docs/Tr%20neuro-procesamiento-final.pptx)
+
+Both coursework documents are preserved unchanged, including their original figures, tables and participant-specific metrics. They document the reported findings; the results have not been independently regenerated for this repository.
 
 ## Run
 
