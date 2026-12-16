@@ -1,0 +1,14 @@
+.DS_Store
+.MATLABDriveTag
+*.asv
+*.mat
+*.set
+*.fdt
+*.edf
+*.bdf
+*.gdf
+*.csv
+*.log
+*.fig
+output/
+results/
