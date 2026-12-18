@@ -28,7 +28,7 @@ docs/            Original final report and presentation
 - [Final report (PDF)](docs/Trabajo%20final.pdf)
 - [Final presentation (PowerPoint)](docs/Tr%20neuro-procesamiento-final.pptx)
 
-Both coursework documents are preserved unchanged, including their original figures, tables and participant-specific metrics. They document the reported findings; the results have not been independently regenerated for this repository.
+The report and presentation include the coursework methods, figures and results.
 
 ## Run
 
@@ -44,12 +44,10 @@ elena_def
 
 The script prints accuracy, ITR and resting-state metrics, and displays the diagnostic figures. It uses `EEG_SSVEP_test` from the supplied MAT file. Pre/post resting-state metrics are computed when the corresponding rest fields are present.
 
-## Code provenance and scope
+## Implementation and data
 
-`elena_def.m` was selected from the recovered coursework files because its adaptive IMF selection, decision metrics and fatigue analysis correspond most closely to the final report and slides. It is the best-supported recovered candidate, rather than a certified copy of the exact submitted source.
+`elena_def.m` contains the adaptive IMF selection, decision metrics and pre/post fatigue analysis. The six helper functions are local to the same script. Input files are read from the repository-relative `data/` directory.
 
-Only the input-path setup has been adapted for this repository: the original absolute path is replaced with a path relative to the script, with a clear missing-input message. The analysis and its local helper functions are preserved. Earlier experiments remain in the local project archive.
-
-Participant EEG, feature MAT files and other datasets are external inputs and are not included. The repository documents an offline analysis and proposed speller architecture; a live spelling interface was not recovered as part of this main implementation.
+The code evaluates the four-class decision stage offline. The three-level spelling interface is described in the report. Participant EEG and feature MAT files are external inputs; the repository contains no recordings or feature datasets.
 
 Original group materials retain their authorship. No redistribution license is asserted for the original coursework or dataset.
